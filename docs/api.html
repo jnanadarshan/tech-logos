@@ -3,12 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>API | tech-logos</title>
+  <title>API | Tech Logos by JD Nayak</title>
   <meta name="description" content="URL scheme and JSON schema of the tech-logos static API.">
+  <meta name="author" content="JD Nayak">
+  <link rel="icon" href="assets/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="index.html">tech-logos</a><nav><a href="index.html">Overview</a><a href="logos.html">Logos</a><a href="api.html" aria-current="page">API</a><a href="contributing.html">Contributing</a><a href="trademarks.html">Trademarks</a><a href="https://github.com/jnanadarshan/tech-logos">GitHub</a></nav></header>
+<header><div class="brand"><a href="https://jdnayak.com/"><img src="assets/logo.png" width="40" height="40" alt="jdnayak.com"></a><div><a class="name" href="index.html">Tech Logos</a><a class="by" href="https://jdnayak.com/">by JD Nayak</a></div></div><nav><a href="index.html">Overview</a><a href="logos.html">Logos</a><a href="api.html" aria-current="page">API</a><a href="contributing.html">Contributing</a><a href="trademarks.html">Trademarks</a><a href="https://github.com/jnanadarshan/tech-logos">GitHub</a></nav></header>
 <main>
 <h1>API reference</h1>
 <p>The API is a set of static files on the jsDelivr CDN. Use <code>GET</code>; there is no authentication and there are no query parameters.</p>
@@ -66,6 +70,6 @@ const foundries = logos.filter((l) =&gt; l.category === 'foundry');</code></pre>
 <h2>Command line</h2>
 <pre><code>curl -O https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/logos/asml/color.svg</code></pre>
 </main>
-<footer>Code: <a href="https://github.com/jnanadarshan/tech-logos/blob/main/LICENSE">MIT</a>. Metadata: CC0 1.0. Logos are trademarks of their owners and are not licensed by this project.</footer>
+<footer>Code: <a href="https://github.com/jnanadarshan/tech-logos/blob/main/LICENSE">MIT</a>. Metadata: CC0 1.0. Logos are trademarks of their owners and are not licensed by this project.<br>A project by <a href="https://jdnayak.com/">JD Nayak</a>. <a href="https://jdnayak.com/apps/technology-logo-repository/">Browse the logos on jdnayak.com</a>.</footer>
 </body>
 </html>

@@ -1,12 +1,20 @@
-:root { color-scheme: light dark; --bg: #fff; --fg: #1a1d21; --muted: #5b6470; --line: #dde1e6; --soft: #f4f6f8; --link: #0b62c4; }
-@media (prefers-color-scheme: dark) { :root { --bg: #101317; --fg: #e6e9ed; --muted: #98a2ae; --line: #2a3038; --soft: #181d23; --link: #6cb0ff; } }
+/* Colours and font match jdnayak.com. */
+@font-face { font-family: Inter; src: url(assets/inter.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+:root { color-scheme: light dark; --bg: #fff; --fg: rgb(16 16 16); --heading: #000; --muted: rgb(16 16 16 / 66%); --line: #e5e7eb; --soft: #f6f7f9; --link: rgb(1 97 239); }
+@media (prefers-color-scheme: dark) { :root { --bg: rgb(3 6 32); --fg: rgb(229 236 246); --heading: rgb(247 248 248); --muted: rgb(229 236 246 / 66%); --line: rgb(229 236 246 / 14%); --soft: rgb(229 236 246 / 6%); --link: #60a5fa; } }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, sans-serif; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 Inter, system-ui, sans-serif; }
+h1, h2 { color: var(--heading); line-height: 1.25; letter-spacing: -.02em; }
 header, main, footer { max-width: 56rem; margin: 0 auto; padding: 1rem 1.25rem; }
 header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-bottom: 1px solid var(--line); }
 nav { display: flex; flex-wrap: wrap; gap: 1rem; }
 a { color: var(--link); }
-.brand { font-weight: 700; color: var(--fg); text-decoration: none; }
+header { align-items: center; }
+.brand { display: flex; align-items: center; gap: .6rem; }
+.brand img { display: block; border-radius: 50%; }
+.brand a { display: block; text-decoration: none; line-height: 1.3; }
+.brand .name { font-size: 1.25rem; font-weight: 700; color: var(--heading); }
+.brand .by { font-size: .8rem; color: var(--muted); }
 nav a { text-decoration: none; }
 nav a[aria-current] { color: var(--fg); font-weight: 600; }
 code { font-family: ui-monospace, Menlo, monospace; font-size: .875em; background: var(--soft); padding: .1em .3em; border-radius: 4px; overflow-wrap: anywhere; }
