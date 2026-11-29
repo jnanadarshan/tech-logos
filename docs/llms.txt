@@ -5,6 +5,6 @@
 Logos are trademarks of their owners and are not licensed by this project.
 
 - [Browse the logos on jdnayak.com](https://jdnayak.com/apps/technology-logo-repository/)
-- [JSON index of all logos](https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/dist/index.json)
+- [JSON index of all logos](https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.2.0/dist/index.json)
 - [API reference](https://jnanadarshan.github.io/tech-logos/api.html)
 - [Trademark notice](https://jnanadarshan.github.io/tech-logos/trademarks.html)

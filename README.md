@@ -8,11 +8,11 @@ Documentation: <https://jnanadarshan.github.io/tech-logos/>
 
 Index of every logo, with URLs:
 
-    https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/dist/index.json
+    https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.2.0/dist/index.json
 
 A single logo:
 
-    https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/logos/asml/color.svg
+    https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.2.0/logos/asml/color.svg
 
 Pin a version in production. Categories: `fabless`, `ip`, `idm`, `memory`, `foundry`, `equipment`, `eda`, `materials`, `osat`.
 

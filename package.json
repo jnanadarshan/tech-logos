@@ -1,6 +1,6 @@
 {
   "name": "tech-logos",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "SVG logos of technology companies, starting with semiconductors, served as static files.",
   "private": true,
   "type": "module",

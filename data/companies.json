@@ -290,8 +290,14 @@
     "category": "memory",
     "wikidata": "Q370719",
     "website": "https://www.skhynix.com/",
-    "logo": null,
-    "note": "rejected: Wikidata logo is the pre-2012 Hynix mark; add the SK hynix logo by hand"
+    "logo": {
+      "file": "SK Hynix.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:SK_Hynix.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
   },
   {
     "id": "kioxia",
@@ -344,8 +350,14 @@
     "category": "foundry",
     "wikidata": "Q691592",
     "website": "https://gf.com/",
-    "logo": null,
-    "note": "no logo on Wikidata"
+    "logo": {
+      "file": "GlobalFoundries logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:GlobalFoundries_logo.svg",
+      "commonsLicense": "CC BY-SA 4.0",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
   },
   {
     "id": "umc",
@@ -689,6 +701,36 @@
     "logo": {
       "file": "Amkor Technology logo.svg",
       "source": "https://commons.wikimedia.org/wiki/File:Amkor_Technology_logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "tata-electronics",
+    "name": "Tata Electronics",
+    "category": "foundry",
+    "wikidata": null,
+    "website": "https://www.tataelectronics.com/",
+    "logo": {
+      "file": "Tata logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tata_logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": "Tata group mark, not the Tata Electronics lockup"
+  },
+  {
+    "id": "onto-innovation",
+    "name": "Onto Innovation",
+    "category": "equipment",
+    "wikidata": null,
+    "website": "https://ontoinnovation.com/",
+    "logo": {
+      "file": "Onto Innovation logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Onto_Innovation_logo.svg",
       "commonsLicense": "Public domain",
       "retrieved": "2026-11-29",
       "verified": false

@@ -17,7 +17,7 @@
 <h1>API reference</h1>
 <p>The API is a set of static files on the jsDelivr CDN. Use <code>GET</code>; there is no authentication and there are no query parameters.</p>
 <h2>Base URL</h2>
-<pre><code>https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0</code></pre>
+<pre><code>https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.2.0</code></pre>
 <h2>Endpoints</h2>
 <table><thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
 <tr><td><code>/dist/index.json</code></td><td>JSON index of all published logos</td></tr>
@@ -44,9 +44,9 @@
 </tbody></table>
 <h2>Example response (shortened)</h2>
 <pre><code>{
-  "version": "0.1.0",
+  "version": "0.2.0",
   "notice": "Logos are trademarks of their owners. See TRADEMARKS.md.",
-  "count": 41,
+  "count": 45,
   "logos": [
     {
       "id": "nvidia",
@@ -55,7 +55,7 @@
       "website": "https://www.nvidia.com/",
       "wikidata": "Q182477",
       "variants": {
-        "color": "https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/logos/nvidia/color.svg"
+        "color": "https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.2.0/logos/nvidia/color.svg"
       },
       "source": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
       "verified": false
@@ -63,12 +63,12 @@
   ]
 }</code></pre>
 <h2>JavaScript</h2>
-<pre><code>const res = await fetch('https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/dist/index.json');
+<pre><code>const res = await fetch('https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.2.0/dist/index.json');
 if (!res.ok) throw new Error(`HTTP ${res.status}`);
 const { logos } = await res.json();
 const foundries = logos.filter((l) =&gt; l.category === 'foundry');</code></pre>
 <h2>Command line</h2>
-<pre><code>curl -O https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/logos/asml/color.svg</code></pre>
+<pre><code>curl -O https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.2.0/logos/asml/color.svg</code></pre>
 </main>
 <footer>Code: <a href="https://github.com/jnanadarshan/tech-logos/blob/main/LICENSE">MIT</a>. Metadata: CC0 1.0. Logos are trademarks of their owners and are not licensed by this project.<br>A project by <a href="https://jdnayak.com/">JD Nayak</a>. <a href="https://jdnayak.com/apps/technology-logo-repository/">Browse the logos on jdnayak.com</a>.</footer>
 </body>
