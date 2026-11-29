@@ -1,0 +1,698 @@
+[
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "category": "fabless",
+    "wikidata": "Q182477",
+    "website": "https://www.nvidia.com/",
+    "logo": {
+      "file": "NVIDIA logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+      "commonsLicense": "Apache License 2.0",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "amd",
+    "name": "AMD",
+    "category": "fabless",
+    "wikidata": "Q128896",
+    "website": "https://www.amd.com/",
+    "logo": {
+      "file": "AMD Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:AMD_Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "qualcomm",
+    "name": "Qualcomm",
+    "category": "fabless",
+    "wikidata": "Q544847",
+    "website": "https://www.qualcomm.com/",
+    "logo": {
+      "file": "Qualcomm-Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Qualcomm-Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "broadcom",
+    "name": "Broadcom",
+    "category": "fabless",
+    "wikidata": "Q790060",
+    "website": "https://www.broadcom.com/",
+    "logo": {
+      "file": "Broadcom logo (2016-present).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Broadcom_logo_(2016-present).svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "mediatek",
+    "name": "MediaTek",
+    "category": "fabless",
+    "wikidata": "Q699848",
+    "website": "https://www.mediatek.com/",
+    "logo": {
+      "file": "MediaTek Logo wiki.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:MediaTek_Logo_wiki.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "marvell",
+    "name": "Marvell",
+    "category": "fabless",
+    "wikidata": "Q1347782",
+    "website": "https://www.marvell.com/",
+    "logo": {
+      "file": "Marvell Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Marvell_Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "arm",
+    "name": "Arm",
+    "category": "ip",
+    "wikidata": "Q296782",
+    "website": "https://www.arm.com/",
+    "logo": {
+      "file": "Arm logo 2025.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arm_logo_2025.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "intel",
+    "name": "Intel",
+    "category": "idm",
+    "wikidata": "Q248",
+    "website": "https://www.intel.com",
+    "logo": {
+      "file": "Intel logo 2023.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Intel_logo_2023.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "samsung",
+    "name": "Samsung",
+    "category": "idm",
+    "wikidata": "Q20716",
+    "website": "https://www.samsung.com/",
+    "logo": {
+      "file": "Samsung Black icon.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Samsung_Black_icon.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "texas-instruments",
+    "name": "Texas Instruments",
+    "category": "idm",
+    "wikidata": "Q193412",
+    "website": "http://ti.com",
+    "logo": {
+      "file": "TexasInstruments-Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:TexasInstruments-Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "infineon",
+    "name": "Infineon",
+    "category": "idm",
+    "wikidata": "Q311394",
+    "website": "https://www.infineon.com/ja",
+    "logo": {
+      "file": "Infineon-Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Infineon-Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "stmicroelectronics",
+    "name": "STMicroelectronics",
+    "category": "idm",
+    "wikidata": "Q661845",
+    "website": "https://www.st.com/",
+    "logo": {
+      "file": "ST logo 2020 blue V.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:ST_logo_2020_blue_V.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "nxp",
+    "name": "NXP",
+    "category": "idm",
+    "wikidata": "Q1155668",
+    "website": "https://www.nxp.jp",
+    "logo": {
+      "file": "NXP Semiconductors logo 2023.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:NXP_Semiconductors_logo_2023.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "analog-devices",
+    "name": "Analog Devices",
+    "category": "idm",
+    "wikidata": "Q484930",
+    "website": "https://www.analog.com/",
+    "logo": {
+      "file": "Analog Devices Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Analog_Devices_Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "onsemi",
+    "name": "onsemi",
+    "category": "idm",
+    "wikidata": "Q1671509",
+    "website": "https://www.onsemi.com/",
+    "logo": {
+      "file": "Onsemi logo 2021.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Onsemi_logo_2021.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "microchip",
+    "name": "Microchip",
+    "category": "idm",
+    "wikidata": "Q1545076",
+    "website": "https://www.microchip.com/",
+    "logo": {
+      "file": "Microchip-Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Microchip-Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "renesas",
+    "name": "Renesas",
+    "category": "idm",
+    "wikidata": "Q1196269",
+    "website": "https://www.renesas.com/",
+    "logo": {
+      "file": "Renesas Electronics logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Renesas_Electronics_logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "rohm",
+    "name": "ROHM",
+    "category": "idm",
+    "wikidata": "Q1192667",
+    "website": "https://www.rohm.co.jp/",
+    "logo": {
+      "file": "Logo ROHM.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_ROHM.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "micron",
+    "name": "Micron",
+    "category": "memory",
+    "wikidata": "Q1197548",
+    "website": "https://tw.micron.com",
+    "logo": {
+      "file": "Micron Technology logo 2024.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Micron_Technology_logo_2024.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "sk-hynix",
+    "name": "SK hynix",
+    "category": "memory",
+    "wikidata": "Q370719",
+    "website": "https://www.skhynix.com/",
+    "logo": null,
+    "note": "rejected: Wikidata logo is the pre-2012 Hynix mark; add the SK hynix logo by hand"
+  },
+  {
+    "id": "kioxia",
+    "name": "Kioxia",
+    "category": "memory",
+    "wikidata": "Q28840043",
+    "website": "https://www.kioxia-holdings.com",
+    "logo": {
+      "file": "Kioxia.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kioxia.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "sandisk",
+    "name": "Sandisk",
+    "category": "memory",
+    "wikidata": "Q260833",
+    "website": "https://www.sandisk.com/",
+    "logo": {
+      "file": "SanDisk 2024 logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:SanDisk_2024_logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "tsmc",
+    "name": "TSMC",
+    "category": "foundry",
+    "wikidata": "Q713418",
+    "website": "https://www.tsmc.com/japanese",
+    "logo": {
+      "file": "TSMC wordmark.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:TSMC_wordmark.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "globalfoundries",
+    "name": "GlobalFoundries",
+    "category": "foundry",
+    "wikidata": "Q691592",
+    "website": "https://gf.com/",
+    "logo": null,
+    "note": "no logo on Wikidata"
+  },
+  {
+    "id": "umc",
+    "name": "UMC",
+    "category": "foundry",
+    "wikidata": "Q143616",
+    "website": "https://www.umc.com/",
+    "logo": {
+      "file": "UMC-Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:UMC-Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "smic",
+    "name": "SMIC",
+    "category": "foundry",
+    "wikidata": "Q648533",
+    "website": "https://www.smics.com/",
+    "logo": {
+      "file": "SMIC logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:SMIC_logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "tower",
+    "name": "Tower Semiconductor",
+    "category": "foundry",
+    "wikidata": "Q7829730",
+    "website": "https://www.towersemi.com",
+    "logo": null,
+    "note": "logo is not SVG: Logo-RGB+tag.jpg"
+  },
+  {
+    "id": "rapidus",
+    "name": "Rapidus",
+    "category": "foundry",
+    "wikidata": "Q115165470",
+    "website": "https://www.rapidus.inc/",
+    "logo": {
+      "file": "Rapidus logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rapidus_logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "asml",
+    "name": "ASML",
+    "category": "equipment",
+    "wikidata": "Q297879",
+    "website": "https://www.asml.com/",
+    "logo": {
+      "file": "ASML Holding N.V. logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:ASML_Holding_N.V._logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "applied-materials",
+    "name": "Applied Materials",
+    "category": "equipment",
+    "wikidata": "Q621610",
+    "website": "https://www.appliedmaterials.com/",
+    "logo": {
+      "file": "Applied Materials Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Applied_Materials_Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "lam-research",
+    "name": "Lam Research",
+    "category": "equipment",
+    "wikidata": "Q1342041",
+    "website": "https://www.lamresearch.com/",
+    "logo": {
+      "file": "Lam-Research-Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lam-Research-Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "kla",
+    "name": "KLA",
+    "category": "equipment",
+    "wikidata": "Q624649",
+    "website": "https://www.kla.com/",
+    "logo": {
+      "file": "KLA Corp. logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:KLA_Corp._logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "tokyo-electron",
+    "name": "Tokyo Electron",
+    "category": "equipment",
+    "wikidata": "Q1351484",
+    "website": "https://www.tel.co.jp/",
+    "logo": {
+      "file": "Tokyo Electron logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Electron_logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "screen",
+    "name": "SCREEN",
+    "category": "equipment",
+    "wikidata": "Q11435639",
+    "website": "http://www.screen.co.jp/eng/",
+    "logo": null,
+    "note": "logo is not SVG: Dainippon-Screen-01.jpg"
+  },
+  {
+    "id": "asm",
+    "name": "ASM",
+    "category": "equipment",
+    "wikidata": "Q2478569",
+    "website": "https://www.asm.com/",
+    "logo": {
+      "file": "ASM Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:ASM_Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "advantest",
+    "name": "Advantest",
+    "category": "equipment",
+    "wikidata": "Q2722179",
+    "website": "https://www.advantest.com/ja",
+    "logo": {
+      "file": "ADVANTEST company logos.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:ADVANTEST_company_logos.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "teradyne",
+    "name": "Teradyne",
+    "category": "equipment",
+    "wikidata": "Q2404292",
+    "website": "https://www.teradyne.com/",
+    "logo": {
+      "file": "Teradyne logo 2014.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Teradyne_logo_2014.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "disco",
+    "name": "DISCO",
+    "category": "equipment",
+    "wikidata": "Q5281524",
+    "website": "http://www.disco.co.jp/",
+    "logo": null,
+    "note": "no logo on Wikidata"
+  },
+  {
+    "id": "nikon",
+    "name": "Nikon",
+    "category": "equipment",
+    "wikidata": "Q1218180",
+    "website": "https://www.nikon.com/",
+    "logo": {
+      "file": "Nikon Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nikon_Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "canon",
+    "name": "Canon",
+    "category": "equipment",
+    "wikidata": "Q62621",
+    "website": "https://global.canon/",
+    "logo": {
+      "file": "Canon wordmark.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Canon_wordmark.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "zeiss",
+    "name": "ZEISS",
+    "category": "equipment",
+    "wikidata": "Q282186",
+    "website": "https://www.zeiss.com",
+    "logo": {
+      "file": "Zeiss logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeiss_logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "synopsys",
+    "name": "Synopsys",
+    "category": "eda",
+    "wikidata": "Q2303478",
+    "website": "https://www.synopsys.com/",
+    "logo": {
+      "file": "Synopsys Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Synopsys_Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "cadence",
+    "name": "Cadence",
+    "category": "eda",
+    "wikidata": "Q608776",
+    "website": "https://www.cadence.com/",
+    "logo": {
+      "file": "Cadence-Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cadence-Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "siemens",
+    "name": "Siemens",
+    "category": "eda",
+    "wikidata": "Q81230",
+    "website": "https://www.siemens.com/",
+    "logo": {
+      "file": "Siemens AG logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Siemens_AG_logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "shin-etsu",
+    "name": "Shin-Etsu Chemical",
+    "category": "materials",
+    "wikidata": "Q904284",
+    "website": "http://www.shinetsu.co.jp/",
+    "logo": null,
+    "note": "no logo on Wikidata"
+  },
+  {
+    "id": "sumco",
+    "name": "SUMCO",
+    "category": "materials",
+    "wikidata": "Q2208172",
+    "website": "https://www.sumcosi.com/english/",
+    "logo": {
+      "file": "Sumco Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sumco_Logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  },
+  {
+    "id": "entegris",
+    "name": "Entegris",
+    "category": "materials",
+    "wikidata": "Q5380128",
+    "website": "http://www.entegris.com",
+    "logo": null,
+    "note": "no logo on Wikidata"
+  },
+  {
+    "id": "linde",
+    "name": "Linde",
+    "category": "materials",
+    "wikidata": "Q682759",
+    "website": "http://www.linde.com/",
+    "logo": null,
+    "note": "logo is not SVG: Linde plc logo.png"
+  },
+  {
+    "id": "ase",
+    "name": "ASE",
+    "category": "osat",
+    "wikidata": "Q25054159",
+    "website": "https://ase.aseglobal.com/",
+    "logo": null,
+    "note": "no logo on Wikidata"
+  },
+  {
+    "id": "amkor",
+    "name": "Amkor",
+    "category": "osat",
+    "wikidata": "Q472536",
+    "website": "https://amkor.com/",
+    "logo": {
+      "file": "Amkor Technology logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Amkor_Technology_logo.svg",
+      "commonsLicense": "Public domain",
+      "retrieved": "2026-11-29",
+      "verified": false
+    },
+    "note": null
+  }
+]
