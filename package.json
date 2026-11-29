@@ -1,0 +1,16 @@
+{
+  "name": "tech-logos",
+  "version": "0.1.0",
+  "description": "SVG logos of technology companies, starting with semiconductors, served as static files.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/build.mjs --check",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "devDependencies": {
+    "svgo": "^4.1.0"
+  }
+}
