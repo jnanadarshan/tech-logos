@@ -1,0 +1,50 @@
+nvidia	NVIDIA	fabless	Nvidia
+amd	AMD	fabless	AMD
+qualcomm	Qualcomm	fabless	Qualcomm
+broadcom	Broadcom	fabless	Broadcom
+mediatek	MediaTek	fabless	MediaTek
+marvell	Marvell	fabless	Marvell Technology
+arm	Arm	ip	Arm Holdings
+intel	Intel	idm	Intel
+samsung	Samsung	idm	Samsung
+texas-instruments	Texas Instruments	idm	Texas Instruments
+infineon	Infineon	idm	Infineon Technologies
+stmicroelectronics	STMicroelectronics	idm	STMicroelectronics
+nxp	NXP	idm	NXP Semiconductors
+analog-devices	Analog Devices	idm	Analog Devices
+onsemi	onsemi	idm	Onsemi
+microchip	Microchip	idm	Microchip Technology
+renesas	Renesas	idm	Renesas Electronics
+rohm	ROHM	idm	Rohm
+micron	Micron	memory	Micron Technology
+sk-hynix	SK hynix	memory	SK Hynix
+kioxia	Kioxia	memory	Kioxia
+sandisk	Sandisk	memory	Sandisk
+tsmc	TSMC	foundry	TSMC
+globalfoundries	GlobalFoundries	foundry	GlobalFoundries
+umc	UMC	foundry	United Microelectronics Corporation
+smic	SMIC	foundry	Semiconductor Manufacturing International Corporation
+tower	Tower Semiconductor	foundry	Tower Semiconductor
+rapidus	Rapidus	foundry	Rapidus
+asml	ASML	equipment	ASML Holding
+applied-materials	Applied Materials	equipment	Applied Materials
+lam-research	Lam Research	equipment	Lam Research
+kla	KLA	equipment	KLA Corporation
+tokyo-electron	Tokyo Electron	equipment	Tokyo Electron
+screen	SCREEN	equipment	Screen Holdings
+asm	ASM	equipment	ASM International (company)
+advantest	Advantest	equipment	Advantest
+teradyne	Teradyne	equipment	Teradyne
+disco	DISCO	equipment	Disco Corporation
+nikon	Nikon	equipment	Nikon
+canon	Canon	equipment	Canon Inc.
+zeiss	ZEISS	equipment	Carl Zeiss AG
+synopsys	Synopsys	eda	Synopsys
+cadence	Cadence	eda	Cadence Design Systems
+siemens	Siemens	eda	Siemens
+shin-etsu	Shin-Etsu Chemical	materials	Shin-Etsu Chemical
+sumco	SUMCO	materials	Sumco
+entegris	Entegris	materials	Entegris
+linde	Linde	materials	Linde plc
+ase	ASE	osat	ASE Group
+amkor	Amkor	osat	Amkor Technology
