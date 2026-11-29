@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview | tech-logos</title>
+  <meta name="description" content="SVG logos of technology companies, served as static files.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">tech-logos</a><nav><a href="index.html" aria-current="page">Overview</a><a href="logos.html">Logos</a><a href="api.html">API</a><a href="contributing.html">Contributing</a><a href="trademarks.html">Trademarks</a><a href="https://github.com/jnanadarshan/tech-logos">GitHub</a></nav></header>
+<main>
+<h1>tech-logos</h1>
+<p>SVG logos of technology companies, starting with semiconductors, served as static files. No API key, no server.</p>
+<h2>Quick start</h2>
+<p>Index of every logo, with URLs:</p>
+<pre><code>https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/dist/index.json</code></pre>
+<p>A single logo:</p>
+<pre><code>https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/logos/asml/color.svg</code></pre>
+<pre><code>&lt;img src="https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/logos/asml/color.svg" alt="ASML" height="32"&gt;</code></pre>
+<p>Pin a version in production.</p>
+<h2>Categories</h2>
+<p><code>fabless</code> <code>ip</code> <code>idm</code> <code>memory</code> <code>foundry</code> <code>equipment</code> <code>eda</code> <code>materials</code> <code>osat</code></p>
+<h2>Status</h2>
+<p>Early release. Logos were collected from Wikimedia Commons through Wikidata and are marked <code>"verified": false</code> until checked against the company's own brand or press page.</p>
+<p><strong>Read the <a href="trademarks.html">trademark notice</a> before using any logo.</strong></p>
+<h2>Develop</h2>
+<pre><code>npm ci
+npm run fetch      # download missing logos
+npm run build      # validate and write dist/index.json
+npm test</code></pre>
+</main>
+<footer>Code: <a href="https://github.com/jnanadarshan/tech-logos/blob/main/LICENSE">MIT</a>. Metadata: CC0 1.0. Logos are trademarks of their owners and are not licensed by this project.</footer>
+</body>
+</html>

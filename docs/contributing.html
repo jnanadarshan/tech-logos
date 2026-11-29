@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contributing | tech-logos</title>
+  <meta name="description" content="How to add a logo to tech-logos.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">tech-logos</a><nav><a href="index.html">Overview</a><a href="logos.html">Logos</a><a href="api.html">API</a><a href="contributing.html" aria-current="page">Contributing</a><a href="trademarks.html">Trademarks</a><a href="https://github.com/jnanadarshan/tech-logos">GitHub</a></nav></header>
+<main>
+<h1>Contributing</h1>
+<ol>
+<li>Add the company to <code>scripts/companies.tsv</code> and <code>data/companies.json</code>.</li>
+<li>Put the official SVG in <code>logos/&lt;id&gt;/color.svg</code> (optional: <code>mono.svg</code>, <code>wordmark.svg</code>).</li>
+<li>Record <code>logo.source</code> (an https page the file came from) and <code>logo.retrieved</code>.</li>
+<li>Set <code>logo.verified</code> to <code>true</code> only after comparing with the company's brand or press page.</li>
+<li>Run <code>npm test &amp;&amp; npm run build</code>.</li>
+</ol>
+<p>Not accepted: traced, redrawn or AI-generated logos, embedded raster images, live text, scripts, external references, files over 100 kB, or logos whose brand terms forbid redistribution.</p>
+<p><a href="https://github.com/jnanadarshan/tech-logos/pulls">Open a pull request</a></p>
+</main>
+<footer>Code: <a href="https://github.com/jnanadarshan/tech-logos/blob/main/LICENSE">MIT</a>. Metadata: CC0 1.0. Logos are trademarks of their owners and are not licensed by this project.</footer>
+</body>
+</html>

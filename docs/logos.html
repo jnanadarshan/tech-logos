@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logos | tech-logos</title>
+  <meta name="description" content="Browse and search the logos in tech-logos.">
+  <link rel="stylesheet" href="style.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="index.html">tech-logos</a><nav><a href="index.html">Overview</a><a href="logos.html" aria-current="page">Logos</a><a href="api.html">API</a><a href="contributing.html">Contributing</a><a href="trademarks.html">Trademarks</a><a href="https://github.com/jnanadarshan/tech-logos">GitHub</a></nav></header>
+<main>
+<h1>Logos</h1>
+<p>Select a logo to open its SVG. See the <a href="trademarks.html">trademark notice</a> before use.</p>
+<div class="filters">
+  <input id="search" type="search" placeholder="Search by name" aria-label="Search by name">
+  <select id="category" aria-label="Category"><option value="">All categories</option></select>
+</div>
+<p id="status" role="status">Loading…</p>
+<ul id="gallery"></ul>
+<noscript><p>The gallery needs JavaScript. The full list is in the JSON index; see the API page.</p></noscript>
+</main>
+<footer>Code: <a href="https://github.com/jnanadarshan/tech-logos/blob/main/LICENSE">MIT</a>. Metadata: CC0 1.0. Logos are trademarks of their owners and are not licensed by this project.</footer>
+</body>
+</html>

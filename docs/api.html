@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API | tech-logos</title>
+  <meta name="description" content="URL scheme and JSON schema of the tech-logos static API.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">tech-logos</a><nav><a href="index.html">Overview</a><a href="logos.html">Logos</a><a href="api.html" aria-current="page">API</a><a href="contributing.html">Contributing</a><a href="trademarks.html">Trademarks</a><a href="https://github.com/jnanadarshan/tech-logos">GitHub</a></nav></header>
+<main>
+<h1>API reference</h1>
+<p>The API is a set of static files on the jsDelivr CDN. Use <code>GET</code>; there is no authentication and there are no query parameters.</p>
+<h2>Base URL</h2>
+<pre><code>https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0</code></pre>
+<h2>Endpoints</h2>
+<table><thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
+<tr><td><code>/dist/index.json</code></td><td>JSON index of all published logos</td></tr>
+<tr><td><code>/logos/{id}/{variant}.svg</code></td><td>One SVG logo</td></tr>
+</tbody></table>
+<p><code>variant</code> is <code>color</code>, <code>mono</code> or <code>wordmark</code>. Every published logo has <code>color</code>; the others are optional, so read the <code>variants</code> object rather than building their URLs. An unknown path returns <code>404</code>.</p>
+<h2>Index object</h2>
+<table><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody>
+<tr><td><code>version</code></td><td>string</td><td>Release version</td></tr>
+<tr><td><code>notice</code></td><td>string</td><td>Trademark notice</td></tr>
+<tr><td><code>count</code></td><td>number</td><td>Number of entries in <code>logos</code></td></tr>
+<tr><td><code>logos</code></td><td>array</td><td>Logo entries</td></tr>
+</tbody></table>
+<h2>Logo entry</h2>
+<table><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody>
+<tr><td><code>id</code></td><td>string</td><td>Stable lowercase, hyphenated identifier</td></tr>
+<tr><td><code>name</code></td><td>string</td><td>Company name</td></tr>
+<tr><td><code>category</code></td><td>string</td><td>One of the <a href="index.html">categories</a></td></tr>
+<tr><td><code>website</code></td><td>string</td><td>Company website</td></tr>
+<tr><td><code>wikidata</code></td><td>string</td><td>Wikidata item id</td></tr>
+<tr><td><code>variants</code></td><td>object</td><td>Variant name to SVG URL</td></tr>
+<tr><td><code>source</code></td><td>string</td><td>Page the file came from</td></tr>
+<tr><td><code>verified</code></td><td>boolean</td><td>Whether it was checked against the company's brand or press page</td></tr>
+</tbody></table>
+<h2>Example response (shortened)</h2>
+<pre><code>{
+  "version": "0.1.0",
+  "notice": "Logos are trademarks of their owners. See TRADEMARKS.md.",
+  "count": 41,
+  "logos": [
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "category": "fabless",
+      "website": "https://www.nvidia.com/",
+      "wikidata": "Q182477",
+      "variants": {
+        "color": "https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/logos/nvidia/color.svg"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+      "verified": false
+    }
+  ]
+}</code></pre>
+<h2>JavaScript</h2>
+<pre><code>const res = await fetch('https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/dist/index.json');
+if (!res.ok) throw new Error(`HTTP ${res.status}`);
+const { logos } = await res.json();
+const foundries = logos.filter((l) =&gt; l.category === 'foundry');</code></pre>
+<h2>Command line</h2>
+<pre><code>curl -O https://cdn.jsdelivr.net/gh/jnanadarshan/tech-logos@0.1.0/logos/asml/color.svg</code></pre>
+</main>
+<footer>Code: <a href="https://github.com/jnanadarshan/tech-logos/blob/main/LICENSE">MIT</a>. Metadata: CC0 1.0. Logos are trademarks of their owners and are not licensed by this project.</footer>
+</body>
+</html>

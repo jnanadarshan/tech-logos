@@ -2,6 +2,8 @@
 
 SVG logos of technology companies, starting with semiconductors, served as static files. No API key, no server.
 
+Documentation: <https://jnanadarshan.github.io/tech-logos/>
+
 ## Use
 
 Index of every logo, with URLs:
